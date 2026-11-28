@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f3ed">
+  <meta name="description" content="Whimsical, handmade-style dangling earrings with a little sparkle, colour and charm. Discover Shimmerelle.">
+  <title>Shimmerelle — Whimsical dangling earrings</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="brand.css">
+</head>
+<body>
+  <div class="announcement">A little something lovely, delivered with care <img class="inline-brand-symbol" src="Logo without text.png" alt=""></div>
+  <header class="site-header">
+    <a class="wordmark" href="#top" aria-label="Shimmerelle home">Shimmerelle<img class="brand-symbol" src="Logo without text.png" alt=""></a>
+    <nav aria-label="Main navigation"><a href="#collection">The collection</a><a href="#about">Our story</a></nav>
+    <button class="cart-trigger" id="open-cart" aria-label="Open shopping bag">Bag <span id="cart-count">0</span></button>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <h1><span class="gold-text">Let your</span><br><em>light dangle.</em></h1>
+        <p class="hero-text">Long, lovely earrings with playful beads, delicate sparkle and a little magic in every sway.</p>
+        <a class="button button-dark hero-cta" href="#collection">Find your pair <span>↘</span></a>
+      </div>
+      <div class="hero-art">
+        <img id="hero-product-image" src="images/Flora Belle 1.png" alt="Flora Belle whimsical dangling earrings with floral and pearl details">
+      </div>
+    </section>
+
+    <section class="collection section-wrap" id="collection">
+      <div class="section-heading"><div><h2>The collection<span>.</span></h2></div><p>Beads, pearls, florals and sparkle.<br>Find the pair that feels like you.</p></div>
+      <div class="filters" id="filters" aria-label="Filter products"></div>
+      <div id="product-grid" class="product-grid" aria-live="polite"><div class="loading">Gathering the good things…</div></div>
+    </section>
+
+    <section class="note-band" id="about"><img class="story-logo" src="Logo without text.png" alt="Shimmerelle symbol"><p class="eyebrow">THE STORY OF SHIMMERELLE</p><h2><span class="gold-text">Little treasures.</span><br><em>Big personality.</em></h2><p>Born from a love of long, dangling earrings, Shimmerelle celebrates the playful side of getting dressed. Think delicate crystals, pearls, beads and floral details that catch the light and sway with every movement. Each pair brings a little whimsy to special occasions and ordinary days alike.</p><a href="#collection">Find a pair to make your own <span>↗</span></a><img class="note-flower" src="Logo without text.png" alt=""></section>
+  </main>
+
+  <footer><a class="wordmark" href="#top">Shimmerelle<img class="brand-symbol" src="Logo without text.png" alt=""></a><p>Long earrings. Little moments of magic.</p><span>© <span id="year"></span> Shimmerelle</span></footer>
+
+  <div class="scrim" id="scrim"></div>
+  <aside class="cart-panel" id="cart-panel" aria-label="Your shopping bag" aria-hidden="true">
+    <div class="cart-head"><div><p class="eyebrow">YOUR LITTLE FINDS</p><h2>Your bag <span id="panel-count">(0)</span></h2></div><button id="close-cart" class="close-button" aria-label="Close shopping bag">×</button></div>
+    <div class="cart-items" id="cart-items"></div>
+    <div class="cart-bottom"><p class="price-note">Prices shown are a guide. We’ll confirm availability, delivery and the final amount in chat.</p><div class="cart-total"><span>Estimated total</span><strong id="cart-total">₹0</strong></div><button class="button button-dark whatsapp-button" id="whatsapp-checkout">Continue on WhatsApp <span>↗</span></button><p class="privacy-note">WhatsApp will open with your order ready to send.</p></div>
+  </aside>
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
